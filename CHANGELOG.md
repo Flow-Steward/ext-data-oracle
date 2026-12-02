@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.17 - 2026-12-02
+
+- Update the reviewed Toolbox Go dependency lock to use `github.com/googleapis/enterprise-certificate-proxy` v0.3.26.
+- Rebuild the Linux AMD64 and ARM64 native payloads.
+
 ## 1.1.16 - 2026-12-01
 
 - Update the reviewed Toolbox Go dependency lock to use `github.com/golang-jwt/jwt/v5` v5.4.0.
