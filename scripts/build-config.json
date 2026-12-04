@@ -17,7 +17,7 @@
   },
   "go_image_role": "bootstrap",
   "module_lock": {
-    "go.mod": "f9f0779a97dd0cb999ea87672688759bcba1cb5e037a01e5bb3a1c325175c354",
-    "go.sum": "4e6254ba748678b6d309ad5887c4034a66b76d0489c2e486456ca4cb2315b869"
+    "go.mod": "491311bcee6b67c78db5c4754c6518873e6af3d6957f834bbbb49f233d5aaeb6",
+    "go.sum": "5da3f26fbb1d6015ae3db98f16e37feda7257c5b9254e36924ec470e62624e10"
   }
 }
