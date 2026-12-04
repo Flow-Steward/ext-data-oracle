@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.18 - 2026-12-04
+
+- Update the pinned Toolbox source to v1.19.0 and rebase the connector and approved profile patches.
+- Update Cloud SQL Connector to v1.27.2, GAX to v2.27.1, Google Gen AI to v1.80.0, and OpenTelemetry modules to v1.48.0.
+- Rebuild the Linux AMD64 and ARM64 native payloads.
+
 ## 1.1.17 - 2026-12-02
 
 - Update the reviewed Toolbox Go dependency lock to use `github.com/googleapis/enterprise-certificate-proxy` v0.3.26.

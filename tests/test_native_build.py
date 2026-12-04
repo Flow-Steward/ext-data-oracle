@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def test_actual_native_artifacts_and_provenance():
     p = json.loads((ROOT / "toolbox-provenance.json").read_text())
-    assert p["commit"] == "24762d91babd43d91afc3daeeece1cb446266c54"
+    assert p["commit"] == "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e"
     assert p["driver"]["version"] == "v3.0.1"
     assert hashlib.sha256((ROOT / p["patch"]).read_bytes()).hexdigest() == p["patch_sha256"]
     assert p["packages"] == [

@@ -1,5 +1,5 @@
 diff --git a/internal/sources/oracle/oracle.go b/internal/sources/oracle/oracle.go
-index 4810e98a1d..2bfe24c3cf 100644
+index 5ddfe299782054f28637f18ec3300b16b4c5c5c9..ada4dfc8507a91f89a5e4d1c608f9f170172e4fe 100644
 --- a/internal/sources/oracle/oracle.go
 +++ b/internal/sources/oracle/oracle.go
 @@ -3,19 +3,20 @@ package oracle
@@ -316,7 +316,7 @@ index 4810e98a1d..2bfe24c3cf 100644
  	return db, nil
  }
 diff --git a/internal/sources/oracle/oracle_test.go b/internal/sources/oracle/oracle_test.go
-index 89f9afa06f..0549320ad0 100644
+index 89f9afa06f8c78a77984c3486e2abdb079aba9ed..0549320ad0ffdc4cbab88dbc89e974ed623b0d73 100644
 --- a/internal/sources/oracle/oracle_test.go
 +++ b/internal/sources/oracle/oracle_test.go
 @@ -1,288 +1,110 @@
@@ -695,7 +695,7 @@ index 89f9afa06f..0549320ad0 100644
  }
 diff --git a/internal/tools/oracle/oraclesql/flowsteward_callpath_test.go b/internal/tools/oracle/oraclesql/flowsteward_callpath_test.go
 new file mode 100644
-index 0000000000..4e72d1ece0
+index 0000000000000000000000000000000000000000..4e72d1ece04f22a2c542d78da07a7e0562c241ee
 --- /dev/null
 +++ b/internal/tools/oracle/oraclesql/flowsteward_callpath_test.go
 @@ -0,0 +1,57 @@
@@ -757,7 +757,7 @@ index 0000000000..4e72d1ece0
 +	}
 +}
 diff --git a/internal/tools/oracle/oraclesql/oraclesql.go b/internal/tools/oracle/oraclesql/oraclesql.go
-index 40d70f0919..7076c935d3 100644
+index f10f7c373cca64e0c1bc4dc2d685a6536d3848de..404335ceaab9eb4e86eb443751996e3898319dcb 100644
 --- a/internal/tools/oracle/oraclesql/oraclesql.go
 +++ b/internal/tools/oracle/oraclesql/oraclesql.go
 @@ -3,10 +3,14 @@
@@ -878,7 +878,7 @@ index 40d70f0919..7076c935d3 100644
 +	return false
 +}
 diff --git a/internal/tools/oracle/oraclesql/oraclesql_test.go b/internal/tools/oracle/oraclesql/oraclesql_test.go
-index 3ea3b8aac5..e12bbdf028 100644
+index 3ea3b8aac57155d8ca8f750b7a7f6730f7f587ce..e12bbdf02866f929e80968f643846e7249b7e823 100644
 --- a/internal/tools/oracle/oraclesql/oraclesql_test.go
 +++ b/internal/tools/oracle/oraclesql/oraclesql_test.go
 @@ -1,142 +1,28 @@

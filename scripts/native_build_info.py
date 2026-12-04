@@ -139,7 +139,7 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
     }
     if any(entry.get(key) != value for key, value in expected.items()):
         raise ValueError("native build information does not match provenance")
-    if provenance.get("commit") != "24762d91babd43d91afc3daeeece1cb446266c54":
+    if provenance.get("commit") != "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e":
         raise ValueError("native source commit does not match the reviewed baseline")
     if (
         provenance.get("go_image")
@@ -152,19 +152,19 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
         provenance.get("upstream_commit"),
     ) != (
         "https://github.com/googleapis/mcp-toolbox",
-        "v1.18.0",
-        "24762d91babd43d91afc3daeeece1cb446266c54",
+        "v1.19.0",
+        "e396fc7d4787ac3aaa9b369764d91e4f9241ba9e",
     ):
         raise ValueError("native upstream source identity does not match the reviewed baseline")
     safety_path = root / "scripts/patches/0001-flowsteward-oracle-safety.patch"
     if (
         provenance.get("patch") != "scripts/patches/0001-flowsteward-oracle-safety.patch"
         or provenance.get("patch_sha256")
-        != "f6894e74f30c5225514fd346059992d580a04784e340422cc92e87cd0a80e8d1"
+        != "cfc430e2657cd423da5518d56f73b64f1724822b6a4d8b9310049601b74e5f60"
         or not safety_path.is_file()
         or safety_path.is_symlink()
         or hashlib.sha256(safety_path.read_bytes()).hexdigest()
-        != "f6894e74f30c5225514fd346059992d580a04784e340422cc92e87cd0a80e8d1"
+        != "cfc430e2657cd423da5518d56f73b64f1724822b6a4d8b9310049601b74e5f60"
     ):
         raise ValueError("native connector safety patch is missing or changed")
     if provenance.get("driver") != {"module": "github.com/sijms/go-ora/v3", "version": "v3.0.1"}:
@@ -173,7 +173,7 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
         )
     profile = provenance.get("approved_profiles", {})
     profile_path = root / "scripts/patches/0000-approved-prebuilt-profiles.patch"
-    profile_digest = "633a8c494bc01b2f9b8da00306246927b6b89d2ce78bf288269e53e8a60e5f84"
+    profile_digest = "2b6d8c0287eaef32fe1af60751b8afbbe25c52ba45d565aa851ef229c8999ec9"
     if (
         profile
         != {
@@ -227,7 +227,7 @@ def verify_security(root: Path, target: str, provenance: dict) -> None:
     ):
         raise ValueError("native selected compiler metadata is missing or changed")
     baseline = provenance.get("security_baseline", {})
-    digest = "f11d71cc3df06b30de9634e80f8050158d370e57934245d6934251d467938385"
+    digest = "a7643ebd915cb43606b05e3f952fc986f070d6159ae9eedb44bc0f096b0eb064"
     if baseline != {"patch": "scripts/patches/0000-security-baseline.patch", "sha256": digest}:
         raise ValueError("native dependency baseline does not match provenance")
     path = root / baseline["patch"]

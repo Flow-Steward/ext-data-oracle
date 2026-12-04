@@ -1,8 +1,8 @@
 Flow Steward Oracle extension
 Copyright 2026 Flow Steward contributors
 
-Packaged native executable derives from Google MCP Toolbox for Databases v1.18.0,
-commit 24762d91babd43d91afc3daeeece1cb446266c54, Apache License 2.0.
+Packaged native executable derives from Google MCP Toolbox for Databases v1.19.0,
+commit e396fc7d4787ac3aaa9b369764d91e4f9241ba9e, Apache License 2.0.
 Oracle source contributions copyright 2025 Oracle and/or its affiliates.
 Pure-Go Oracle driver github.com/sijms/go-ora/v3 v3.0.1 is MIT licensed.
 The source modification is supplied in scripts/patches/0001-flowsteward-oracle-safety.patch.

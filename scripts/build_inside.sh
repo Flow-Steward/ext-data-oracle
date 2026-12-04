@@ -4,7 +4,7 @@ sh /out/scripts/install-go-toolchain.sh /out/scripts/go-toolchain-selected.json
 cp -a /upstream /src
 cd /src
 git apply /out/scripts/patches/0000-security-baseline.patch
-printf '%s\n' 'a3ce59b6d14f5fc3329c836998bbfbc28dd4948cb5d66b18b2d03c06371c808d  go.mod' '351e0cf15697e2b416b1294d12c69ae8d42e45732ad84708da3a93ab6c51e127  go.sum' | sha256sum -c -
+printf '%s\n' 'f9f0779a97dd0cb999ea87672688759bcba1cb5e037a01e5bb3a1c325175c354  go.mod' '4e6254ba748678b6d309ad5887c4034a66b76d0489c2e486456ca4cb2315b869  go.sum' | sha256sum -c -
 export GOFLAGS=-mod=readonly GOTOOLCHAIN=local GOMAXPROCS=2
 test "$(go version | cut -d ' ' -f 3)" = go1.27.4
 git apply /out/scripts/patches/0000-approved-prebuilt-profiles.patch
@@ -20,11 +20,11 @@ IMPORTS
 test "$(grep -c 'internal/' cmd/internal/imports.go)" = 2
 sha256sum go.mod go.sum > /tmp/fs-module-lock
 go test -p 1 ./internal/sources/oracle ./internal/tools/oracle/oraclesql -count=1
-export SOURCE_DATE_EPOCH=1795211695
+export SOURCE_DATE_EPOCH=1796345763
 for target in linux-amd64 linux-arm64; do
  arch=${target#linux-}
  mkdir -p /out/bin/$target
- CGO_ENABLED=0 GOOS=linux GOARCH=$arch go build -p 1 -trimpath -buildvcs=false -ldflags "-s -w -buildid= -X github.com/googleapis/mcp-toolbox/cmd.buildType=flowsteward.oracle -X github.com/googleapis/mcp-toolbox/cmd.commitSha=24762d91babd43d91afc3daeeece1cb446266c54" -o /out/bin/$target/toolbox .
+ CGO_ENABLED=0 GOOS=linux GOARCH=$arch go build -p 1 -trimpath -buildvcs=false -ldflags "-s -w -buildid= -X github.com/googleapis/mcp-toolbox/cmd.buildType=flowsteward.oracle -X github.com/googleapis/mcp-toolbox/cmd.commitSha=e396fc7d4787ac3aaa9b369764d91e4f9241ba9e" -o /out/bin/$target/toolbox .
  chmod 0755 /out/bin/$target/toolbox
  echo "[PASS] $target $(stat -c %s /out/bin/$target/toolbox) bytes"
 done
