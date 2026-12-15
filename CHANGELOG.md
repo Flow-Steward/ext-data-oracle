@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.20 - 2026-12-15
+
+- Update Toolbox to v1.20.0 and the Go SDK to 1.27.5.
+- Refresh the reviewed Google Cloud, OpenTelemetry, and Go dependency versions.
+- Update development PyYAML to 6.0.5.
+
 ## 1.1.19 - 2026-12-05
 
 - Update OpenTelemetry contrib instrumentation and propagators and `golang.org/x/crypto` to v0.60.0.
